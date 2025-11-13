@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bock Bookit Dashboard</title>
+    
+    <link rel="stylesheet" href="jj.css"> 
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="logo">Bookit Bookstore</div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active"><span class="icon-placeholder">D</span> Dashboard</a>
+                <a href="#" class="nav-item"><span class="icon-placeholder">P</span> Products</a>
+                <a href="#" class="nav-item"><span class="icon-placeholder">M</span> Messages</a>
+                <a href="#" class="nav-item"><span class="icon-placeholder">C</span> Customers</a>
+                <a href="#" class="nav-item"><span class="icon-placeholder">S</span> Settings</a>
+            </nav>
+            <button>Ask to edit</button>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="welcome-text">welcome Bock Bookit Bookstore</div>
+                <div class="header-controls">
+                    <input type="date" value="2025-07-28">
+                    <div class="profile-info">
+                        <img src="user-avatar.png" alt="User" class="avatar">
+                    </div>
+                </div>
+            </header>
+
+            <section class="stat-cards">
+                <div class="card total-sales">
+                    <div class="card-title">Total Sales</div>
+                    <div class="card-value">₦78,509</div>
+                    <div class="card-icon-placeholder"></div>
+                </div>
+                <div class="card total-orders">
+                    <div class="card-title">Total Orders</div>
+                    <div class="card-value">5,209</div>
+                    <div class="card-icon-placeholder"></div>
+                </div>
+                <div class="card new-customers">
+                    <div class="card-title">New Customers</div>
+                    <div class="card-value">509</div>
+                    <div class="card-icon-placeholder"></div>
+                </div>
+                <div class="card top-products">
+                    <div class="card-title">Total Products</div>
+                    <div class="card-value">8,609</div>
+                    <div class="card-icon-placeholder"></div>
+                </div>
+            </section>
+
+                <div class="container">
+        <h1>Sales for the month</h1>
+
+        <div class="chart">
+            <div class="label1">
+                <span>50k<div class="line"></div></span>
+                
+                <span>20k <div class="line"></div></span>
+                <span>10k <div class="line"></div></span>
+                <span>5k <div class="line"></div></span>
+            </div>
+            
+            <div class="barcontainer">
+                
+                <div class="column">
+                    <div class="bar" style="height: 100px;"></div>
+                    <span class="date">July 21st</span>
+                </div>
+                
+                <div class="column">
+                    <div class="bar" style="height: 120px;"></div>
+                    <span class="date">July 22nd</span>
+                </div>
+
+                <div class="column">
+                    <div class="bar" style="height: 155px;"></div>
+                    <span class="date">July 22nd</span>
+                </div>
+
+                <div class="column">
+                    <div class="bar" style="height: 36px;"></div>
+                    <span class="date">July 22nd</span>
+                </div>
+
+                <div class="column">
+                    <div class="bar" style="height: 190px;"></div>
+                    <span class="date">July 22nd</span>
+                </div>
+
+                <div class="column">
+                    <div class="bar" style="height: 65px;"></div>
+                    <span class="date">July 22nd</span>
+                </div>
+
+                <div class="column">
+                    <div class="bar" style="height: 140px;"></div>
+                    <span class="date">July 22nd</span>
+                </div>
+
+            </div>
+            
+        </div>
+
+    </div>
+
+
+                <div class="most-selling-products">
+                    <h3 class="section-title">Most Selling Products</h3>
+                    <div class="product-list">
+                        <div class="product-item">
+                            <span class="product-name">Product A</span>
+                            <span class="product-sales">407 Sold</span>
+                        </div>
+                        <div class="product-item">
+                            <span class="product-name">Product B</span>
+                            <span class="product-sales">322 Sold</span>
+                        </div>
+                        <div class="product-item">
+                            <span class="product-name">Product C</span>
+                            <span class="product-sales">201 Sold</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="recent-orders">
+                <h3 class="section-title">Recent Orders</h3>
+                <a href="#" class="view-all">View All</a>
+                <table class="order-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Product</th>
+                            <th>Customer</th>
+                            <th>Order ID</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Real Americans</td>
+                            <td>John Doe</td>
+                            <td>0125S22</td>
+                            <td>24th July</td>
+                            <td class="status pending">Pending</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Real Americans</td>
+                            <td>John Doe</td>
+                            <td>0125S22</td>
+                            <td>24th July</td>
+                            <td class="status cancelled">Cancelled</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>The Great Book</td>
+                            <td>Jane Smith</td>
+                            <td>0125S23</td>
+                            <td>24th July</td>
+                            <td class="status delivered">Delivered</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

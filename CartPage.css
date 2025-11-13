@@ -1,0 +1,251 @@
+    nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 10px;
+    padding: 10px 50px;
+    color: black;
+}
+nav li{
+    display: inline;
+    margin-left: 100px;
+}
+nav li a{
+    text-decoration: none;
+    color: black;
+}
+
+.progress{
+    font-size: 24px;
+    justify-content: center;
+    align-items: center;
+    padding-left: 250px;
+    margin-top: 100px;
+}
+.progress span{
+    color: #ebeaea;
+}
+
+.done{
+    color: black;
+}
+.form-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart {
+    max-width: 600px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+}
+
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.details {
+    display: flex;
+    gap: 15px;
+}
+
+
+.image{
+    width: 80px;
+    height: 120px;
+    background-color: #f0f0f0; 
+    border: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    text-align: center;
+    color: #888;
+}
+
+
+
+.image svg{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.info {
+    max-width: 250px;
+}
+
+.title {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 5px 0;
+}
+
+.title small {
+    font-weight: normal;
+    color: #666;
+}
+
+.author, .genre {
+    font-size: 14px;
+    color: #555;
+    margin: 2px 0;
+}
+
+.actions {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.qty {
+    margin-right: 15px;
+    padding: 3px;
+}
+
+.link {
+    color: #666;
+    text-decoration: none;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+
+.pricing {
+    width: 150px;
+    text-align: right;
+    color: black;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin: 5px 0;
+    color: black;
+}
+
+.pricing hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 5px 0;
+}
+
+.subtotal {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 15px 0;
+    margin-top: 10px;
+}
+
+.totallabel {
+    font-size: 18px;
+    font-weight: normal;
+    margin-right: 15px;
+}
+
+.totalamount {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 10px 0;
+}
+
+.shopbtn, .checkoutbtn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+
+.shopbtn {
+    background-color: transparent;
+    border: 2px solid #f3687f;
+    color: #f3687f;
+}
+
+
+.checkoutbtn {
+    background-color: #f3687f; 
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.recommendations {
+    font-family: Arial, sans-serif;
+    max-width: 1000px; 
+    margin: 40px auto;
+    text-align: center; 
+}
+
+
+.recommendations .title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+
+.list {
+    display: flex;
+    justify-content: space-between; 
+    padding: 0;
+    margin: 0;
+    list-style: none; 
+}
+
+
+.book {
+    flex-basis: 18%; 
+    text-align: center;
+    padding: 5px;
+}
+
+
+.cover {
+    height: 150px; 
+    width: 100px;
+    margin: 0 auto 10px auto; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+}
+
+
+.name {
+    font-size: 13px;
+    line-height: 1.3;
+    color: #333;
+    margin: 0;
+}
